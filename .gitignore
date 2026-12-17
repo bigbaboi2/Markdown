@@ -1,0 +1,16 @@
+# Build outputs & binaries
+dist/
+dist-native/
+xm.exe
+*.exe
+*.o
+*.obj
+
+# Dependencies
+node_modules/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

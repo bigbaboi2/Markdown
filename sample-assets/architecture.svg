@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="756" height="216" rx="12" ry="12" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="380" y="34" font-family="Segoe UI" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Kiến trúc Vector SVG Render (svg_render.hpp)</text>
+
+  <!-- Node 1 -->
+  <rect x="30" y="72" width="145" height="68" rx="10" ry="10" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <text x="102" y="102" font-family="Segoe UI" font-size="14" font-weight="700" fill="#0969da" text-anchor="middle">Markdown (.md)</text>
+  <text x="102" y="124" font-family="Consolas" font-size="11" fill="#475569" text-anchor="middle">UTF-8 + Line Map</text>
+
+  <!-- Arrow 1 -->
+  <line x1="175" y1="106" x2="218" y2="106" stroke="#64748b" stroke-width="2.2"/>
+  <polygon points="218,100 230,106 218,112" fill="#64748b"/>
+
+  <!-- Node 2 -->
+  <rect x="230" y="72" width="145" height="68" rx="10" ry="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="302" y="102" font-family="Segoe UI" font-size="14" font-weight="700" fill="#7c3aed" text-anchor="middle">md4c Parser</text>
+  <text x="302" y="124" font-family="Consolas" font-size="11" fill="#475569" text-anchor="middle">GFM + Math + Tables</text>
+
+  <!-- Arrow 2 -->
+  <line x1="375" y1="106" x2="418" y2="106" stroke="#64748b" stroke-width="2.2"/>
+  <polygon points="418,100 430,106 418,112" fill="#64748b"/>
+
+  <!-- Node 3 -->
+  <rect x="430" y="72" width="150" height="68" rx="10" ry="10" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="505" y="102" font-family="Segoe UI" font-size="14" font-weight="700" fill="#059669" text-anchor="middle">Direct2D / DWrite</text>
+  <text x="505" y="124" font-family="Consolas" font-size="11" fill="#475569" text-anchor="middle">SVG · Math · Mermaid</text>
+
+  <!-- Arrow 3 -->
+  <line x1="580" y1="106" x2="620" y2="106" stroke="#64748b" stroke-width="2.2"/>
+  <polygon points="620,100 632,106 620,112" fill="#64748b"/>
+
+  <!-- Output Circle -->
+  <circle cx="682" cy="106" r="42" fill="url(#accentGrad)"/>
+  <text x="682" y="103" font-family="Segoe UI" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">xm.exe</text>
+  <text x="682" y="122" font-family="Consolas" font-size="10" fill="#e2e8f0" text-anchor="middle">1 PID</text>
+
+  <text x="380" y="188" font-family="Consolas" font-size="11" fill="#64748b" text-anchor="middle">./sample-assets/architecture.svg (Render vector thuần Direct2D, sắc nét ở mọi mức Zoom)</text>
+</svg>

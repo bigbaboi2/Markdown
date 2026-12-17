@@ -1,0 +1,13 @@
+{
+  "name": "xm-markdown-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dev dependencies to bundle offline Markdown rendering libraries for XM",
+  "devDependencies": {
+    "@highlightjs/cdn-assets": "^11.11.1",
+    "dompurify": "^3.2.4",
+    "katex": "^0.16.21",
+    "marked": "^15.0.7",
+    "mermaid": "^11.4.1"
+  }
+}

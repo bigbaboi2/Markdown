@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="42" viewBox="0 0 260 42">
+  <defs>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="258" height="40" rx="20" ry="20" fill="url(#pillGrad)"/>
+  <circle cx="24" cy="21" r="8" fill="#34d399"/>
+  <text x="142" y="26" font-family="Segoe UI" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">XM Native · 100% Offline C++17</text>
+</svg>
